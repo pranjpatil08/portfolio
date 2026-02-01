@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pranjali S. Patil — Portfolio</title>
+    <meta
+      name="description"
+      content="AI/ML Engineer portfolio — end-to-end ML, RAG apps, FastAPI, Docker, AWS."
+    />
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+    <!-- Background blobs -->
+    <div class="bg">
+      <div class="blob b1"></div>
+      <div class="blob b2"></div>
+      <div class="blob b3"></div>
+      <div class="noise"></div>
+    </div>
+
+    <!-- Top nav -->
+    <header class="nav" id="top">
+      <div class="container nav-inner">
+        <a class="brand" href="#top" aria-label="Home">
+          <span class="brand-badge">P</span>
+          <div class="brand-text">
+            <div class="brand-name">Pranjali S. Patil</div>
+            <div class="brand-sub">AI/ML Engineer • Full-Stack ML</div>
+          </div>
+        </a>
+
+        <nav class="links" aria-label="Primary">
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-cta">
+          <a class="btn ghost" href="https://github.com/pranjpatil08" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+          <button class="btn primary" id="copyEmailBtn" type="button">
+            Copy Email
+          </button>
+        </div>
+
+        <button class="hamburger" id="hamburger" aria-label="Open menu" type="button">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <div class="mobile-menu container" id="mobileMenu" aria-label="Mobile menu">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <div class="mobile-actions">
+          <a class="btn ghost" href="https://github.com/pranjpatil08" target="_blank" rel="noreferrer">GitHub</a>
+          <button class="btn primary" id="copyEmailBtn2" type="button">Copy Email</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-card reveal">
+          <div class="chips">
+            <span class="chip">Open to AI/ML roles</span>
+            <span class="chip">FastAPI • Docker • AWS</span>
+            <span class="chip">RAG • LLM Apps</span>
+          </div>
+
+          <div class="hero-grid">
+            <div class="hero-left">
+              <h1>
+                I build <span class="grad">AI products</span> that look premium
+                and ship reliably.
+              </h1>
+
+              <p class="lead">
+                End-to-end ML engineering: data pipelines, modeling, MLOps,
+                FastAPI backends, and polished UIs (Streamlit/Gradio/React).
+              </p>
+
+              <div class="hero-meta">
+                <div class="meta">
+                  <span class="dot"></span> Buffalo, NY • US
+                </div>
+                <div class="meta">
+                  <span class="dot"></span>
+                  <a href="mailto:pranjpatil08@gmail.com">pranjpatil08@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="hero-actions">
+                <a class="btn primary" href="#projects">View Projects</a>
+                <a class="btn ghost" href="#contact">Contact</a>
+                <!-- Put your resume pdf in root and update this href -->
+                <a class="btn subtle" href="resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+              </div>
+
+              <div class="socials">
+                <a href="https://github.com/pranjpatil08" target="_blank" rel="noreferrer" class="social">GitHub</a>
+                <a href="https://www.linkedin.com/in/pranjali-patil-a398a3383/" target="_blank" rel="noreferrer" class="social">LinkedIn</a>
+                
+              </div>
+            </div>
+
+            <div class="hero-right">
+              <div class="profile-card">
+                <div class="pf-top">
+                  <div class="pf-avatar" aria-label="Profile photo">
+                    <!-- If you have a photo: put it in /images/profile.jpg and uncomment img -->
+                    <!-- <img src="images/profile.jpg" alt="Pranjali profile" /> -->
+                    <span>👩🏻‍💻</span>
+                  </div>
+                  <div class="pf-title">
+                    <div class="pf-name">Pranjali S. Patil</div>
+                    <div class="pf-role">AI/ML Engineer</div>
+                  </div>
+                </div>
+
+                <div class="pf-stats">
+                  <div class="stat">
+                    <div class="stat-num">3+</div>
+                    <div class="stat-label">Flagship Projects</div>
+                  </div>
+                  <div class="stat">
+                    <div class="stat-num">Fast</div>
+                    <div class="stat-label">Ship + Iterate</div>
+                  </div>
+                  <div class="stat">
+                    <div class="stat-num">E2E</div>
+                    <div class="stat-label">From Data → Deploy</div>
+                  </div>
+                </div>
+
+                <div class="pf-mini">
+                  <div class="mini-title">Highlights</div>
+                  <ul>
+                    <li>MLflow tracking + Docker CI/CD</li>
+                    <li>RAG chatbot with strict citations</li>
+                    <li>AWS ECR/ECS deployment-ready</li>
+                  </ul>
+                </div>
+
+                <a class="btn primary w-full" href="#projects">Explore Work</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section">
+        <div class="section-head reveal">
+          <div class="eyebrow">Portfolio</div>
+          <h2>Projects</h2>
+          <p class="muted">
+            A few builds that show end-to-end engineering, measurable outcomes,
+            and strong UX.
+          </p>
+        </div>
+
+        <div class="toolbar reveal">
+          <div class="search">
+            <input id="searchInput" type="text" placeholder="Search (FastAPI, RAG, AWS, MLflow…)" />
+          </div>
+          <div class="tags" id="tagRow"></div>
+        </div>
+
+        <div class="grid projects" id="projectsGrid"></div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="section">
+        <div class="section-head reveal">
+          <div class="eyebrow">Toolkit</div>
+          <h2>Skills</h2>
+          <p class="muted">Tools I use to ship ML-powered products end-to-end.</p>
+        </div>
+
+        <div class="grid skills reveal">
+          <div class="card">
+            <h3>ML / AI</h3>
+            <div class="pills">
+              <span>Python</span><span>XGBoost</span><span>Scikit-learn</span><span>PyTorch</span>
+              <span>Feature Engineering</span><span>Model Evaluation</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>LLM Apps / RAG</h3>
+            <div class="pills">
+              <span>LangChain</span><span>Vector DB (Chroma)</span><span>Embeddings</span>
+              <span>Citations</span><span>Prompting</span><span>Guardrails</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Backend</h3>
+            <div class="pills">
+              <span>FastAPI</span><span>REST APIs</span><span>Pydantic</span>
+              <span>PostgreSQL</span><span>Auth Basics</span><span>Testing</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>MLOps / Deploy</h3>
+            <div class="pills">
+              <span>MLflow</span><span>Docker</span><span>GitHub Actions</span>
+              <span>AWS ECR/ECS</span><span>CI/CD</span><span>Monitoring-ready</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section id="experience" class="section">
+        <div class="section-head reveal">
+          <div class="eyebrow">Career</div>
+          <h2>Experience</h2>
+          <p class="muted">Roles where I shipped features and improved systems.</p>
+        </div>
+
+        <div class="grid exp reveal">
+          <div class="card">
+            <div class="row">
+              <div>
+                <h3>Web Development Intern</h3>
+                <div class="sub">YB Tradelinks LLP</div>
+              </div>
+              <div class="time">2023–2024</div>
+            </div>
+            <ul class="list">
+              <li>Built an online learning platform from scratch with core flows: course listing, navigation, dashboards.</li>
+              <li>Integrated backend services with clean REST patterns and consistent data flow.</li>
+              <li>Improved usability via UI iteration and component reuse.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="row">
+              <div>
+                <h3>Machine Learning Internship </h3>
+                <div class="sub">Varcons Technologies Pvt. Ltd</div>
+              </div>
+              <div class="time">Feb–Mar 2024</div>
+            </div>
+            <ul class="list">
+              <li>Designed and tested an ML pipeline for dataset preparation and evaluation.</li>
+              <li>Documented weaknesses and proposed fixes aligned with design briefs and client specs.</li>
+              <li>Presented findings with clear visuals, metrics, and recommendations.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="row">
+              <div>
+                <h3>Full-Stack Web Development Intern </h3>
+                <div class="sub">Winsoft Technologies</div>
+              </div>
+              <div class="time">Feb–Mar 2024</div>
+            </div>
+            <ul class="list">
+              <li> Architected and deployed a full-stack Event Management platform supporting event creation, registrations, and admin dashboards</li>
+              <li>Built responsive frontend components to streamline user registration and event workflows.</li>
+              <li>Performed testing, debugging, and performance optimization to ensure stable</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section">
+        <div class="section-head reveal">
+          <div class="eyebrow">Let’s connect</div>
+          <h2>Contact</h2>
+          <p class="muted">
+            If you’re hiring or want to collaborate on ML products, message me.
+          </p>
+        </div>
+
+        <div class="contact-card reveal">
+          <div class="contact-left">
+            <h3></h3>
+            <p class="muted">
+              Open to AI/ML opportunities and collaborations. 
+            </p>
+
+            <div class="contact-actions">
+              <a class="btn primary" href="mailto:ppatil20028@gmail.com?subject=Portfolio%20Inquiry">Email Me</a>
+              
+              <a class="btn subtle" href="https://github.com/pranjpatil08" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+          </div>
+
+          <div class="contact-right">
+            <div class="info">
+              <div class="label">Name</div>
+              <div class="value">Pranjali S. Patil</div>
+            </div>
+            <div class="info">
+              <div class="label">Role</div>
+              <div class="value">AI/ML Engineer</div>
+            </div>
+            <div class="info">
+              <div class="label">Location</div>
+              <div class="value">Buffalo, NY • US</div>
+            </div>
+            <div class="info">
+              <div class="label">Email</div>
+              <div class="value"><a href="mailto:ppatil20028@gmail.com">ppatil20028@gmail.com</a></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div>© <span id="year"></span> Pranjali S. Patil</div>
+        <a href="#top">Back to top ↑</a>
+      </footer>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
